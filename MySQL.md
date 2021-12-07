@@ -1,4 +1,4 @@
-## sql_mode=only_full_group_by解决办法
+## Mac sql_mode=only_full_group_by解决办法
 
 - 创建/etc/my.cnf
 - 添加内容
